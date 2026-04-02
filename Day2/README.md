@@ -1,0 +1,1 @@
+understood the importance of terraform provider and understood the importance of symbols in terraform versions.
